@@ -1,0 +1,8 @@
+.react-multi-carousel-dot button {
+    border: 1px solid #5846f9; /* Set border color of dots */
+  }
+  
+  .react-multi-carousel-dot--active button {
+    background-color: #5846f9; /* Set background color for active dot */
+  }
+  

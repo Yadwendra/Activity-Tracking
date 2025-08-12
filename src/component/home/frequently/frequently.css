@@ -1,0 +1,36 @@
+.accordion-button:not(.collapsed) {
+    color: #5846f9;
+    background-color: white;
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+  z-index: 3;
+  outline: 0;
+   box-shadow: none;
+}
+
+  h2 button {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    margin: 0 30px 0 0;
+    transition: 0.3s;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+
+}
+
+h2 button:hover {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  margin: 0 30px 0 0;
+  transition: 0.3s;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  color: #5846f9;
+
+}

@@ -1,0 +1,117 @@
+/* 
+.dashboard {
+  padding: 0;
+
+}
+.dashboard .card_wrapper {
+  margin: 0;
+  margin-bottom: 40px;
+}
+.dashboard .info-card {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  border-radius: 7px;
+  position: relative;
+  box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+}
+.dashboard .info-card .filter .icon {
+  color: white;
+  font-size: 16px;
+  transition: color 0.3s;
+  padding: 0;
+  background: none;
+  border: 0;
+}
+.dashboard .info-card .filter .icon:hover {
+  color: #aab7cf;
+}
+.dashboard .info-card .icon_info {
+  display: flex;
+  align-items: center;
+  background-color: #3178f7;
+  border-radius: 7px 0;
+  padding: 12px;
+}
+.dashboard .info-card .icon_info .card-icons {
+  font-size: 20px;
+  width: 30px;
+  height: 30px;
+  color: #fff;
+  background: #f6f6fe;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dashboard .info-card .icon_info .info-card-title {
+  font-size: 18px;
+  color: #fff;
+  margin: 0;
+}
+.dashboard .info-card h6 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+.dashboard .branch .icon_info .card-icons {
+  background: #f6f6fe;
+  color: #4154f1;
+}
+.dashboard .team .icon_info .card-icons {
+  background: #e0f8e9;
+  color: #2eca6a;
+}
+.dashboard .user .icon_info .card-icons {
+  background: #ffecdf;
+  color: #ff771d;
+}
+.dashboard .info_count {
+  padding: 30px;
+}
+.dashboard .info_count h6 {
+  font-size: 28px;
+  color: #012970;
+  font-weight: 700;
+  margin: 0;
+  padding: 0;
+  font-family: Roboto, sans-serif;
+}
+.dashboard .news .post-item {
+  display: flex;
+  gap: 15px;
+  padding: 15px 0;
+}
+.dashboard .news .post-item img {
+  width: 80px;
+  border-radius: 5px;
+}
+.dashboard .news .post-item h4 {
+  font-size: 15px;
+  font-weight: bold;
+  margin: 0;
+}
+.dashboard .news .post-item h4 a {
+  color: #012970;
+  transition: color 0.3s;
+}
+.dashboard .news .post-item h4 a:hover {
+  color: #3178f7;
+}
+.dashboard .news .post-item p {
+  font-size: 14px;
+  color: #aab7cf;
+  margin: 0;
+}
+.dashboard .recent-sales .table thead,
+.dashboard .top-selling .table thead {
+  background: #f6f6fe;
+}
+.dashboard .recent-sales .table thead th,
+.dashboard .top-selling .table thead th {
+  border: none;
+}
+.dashboard .recent-sales img,
+.dashboard .top-selling img {
+  border-radius: 5px;
+  max-width: 60px;
+} */

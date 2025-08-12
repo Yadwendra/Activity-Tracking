@@ -1,0 +1,332 @@
+/* Variables */
+$primary-color: #3178f7;
+$secondary-color: #4154f1;
+$hover-color: #2eca6a;
+$text-dark: #012970;
+$text-muted: #aab7cf;
+$background-light: #f6f6fe;
+$border-radius: 7px;
+$card-padding: 12px;
+
+/* Mixins */
+@mixin card-shadow {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Dashboard Styles */
+.dashboard {
+  padding: 0;
+
+  .card_wrapper {
+    margin: 0;
+    margin-bottom: 40px;
+  }
+
+// ---------------------------------------------
+.card_wrapper {
+
+  margin: 0;
+
+  margin-bottom: 40px;
+
+  .dashboard_card {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    color: white;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+
+
+    &:hover {
+
+      transform: translate(-5px);
+
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+
+    }
+
+
+
+    /* Backgrounds for specific cards */
+
+    &.branch {
+
+      background: #207dff; /* Bright Blue */
+
+    }
+
+    &.team {
+
+      background: #34c759; /* Green */
+
+    }
+
+    &.user {
+
+      background: #ff9500; /* Orange */
+
+    }
+
+
+
+    .left {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 15px;
+
+      .icon_wrapper {
+
+        border: 2px solid rgba(255, 255, 255, 0.8);
+
+        padding: 15px 20px;
+
+        border-radius: 12px;
+
+        background: rgba(255, 255, 255, 0.2);
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        transition: all 0.3s ease;
+
+        box-shadow: rgba(255, 255, 255, 0.4) 2px 2px,
+
+          rgba(255, 255, 255, 0.3) 4px 4px, rgba(255, 255, 255, 0.2) 6px 6px,
+
+          rgba(255, 255, 255, 0.1) 8px 8px,
+
+          rgba(255, 255, 255, 0.05) 10px 10px;
+
+
+
+        I {
+
+          font-size: 24px;
+
+          color: white;
+
+        }
+
+      }
+
+
+
+      &:hover .icon_wrapper {
+
+        background: rgba(255, 255, 255, 0.3);
+
+        border-color: rgba(255, 255, 255, 1);
+
+      }
+
+
+
+      h5 {
+
+        font-size: 16px;
+
+        font-weight: 600;
+
+        margin: 0;
+
+        color: white;
+
+      }
+
+
+
+      h6 {
+
+        font-size: 24px;
+
+        font-weight: 700;
+
+        margin: 0;
+
+      }
+
+    }
+
+
+
+    .right {
+
+      svg {
+
+        font-size: 28px;
+
+        color: rgba(255, 255, 255, 0.8);
+
+        transition: color 0.3s ease;
+
+
+
+        &:hover {
+
+          color: rgba(255, 255, 255, 1);
+
+        }
+
+      }
+
+    }
+
+  }
+
+}
+
+
+// ===========================================================
+  // /* Info Cards */
+  // .info-card {
+  //   @include card-shadow;
+  //   background-color: #fff;
+  //   border-radius: $border-radius;
+  //   position: relative;
+  //   box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px,
+  //     rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+
+  //   .filter {
+  //     .icon {
+  //       color: white;
+  //       font-size: 16px;
+  //       transition: color 0.3s;
+  //       padding: 0;
+  //       background: none;
+  //       border: 0;
+
+  //       &:hover {
+  //         color: $text-muted;
+  //       }
+  //     }
+  //   }
+
+  //   .icon_info {
+  //     display: flex;
+  //     align-items: center;
+  //     background-color: $primary-color;
+  //     border-radius: $border-radius 0;
+  //     padding: $card-padding;
+
+  //     .card-icons {
+  //       font-size: 20px;
+  //       width: 30px;
+  //       height: 30px;
+  //       color: #fff;
+  //       background: $background-light;
+  //       border-radius: 50%;
+  //       display: flex;
+  //       justify-content: center;
+  //       align-items: center;
+  //     }
+
+  //     .info-card-title {
+  //       font-size: 18px;
+  //       color: #fff;
+  //       margin: 0;
+  //     }
+  //   }
+
+  //   h6 {
+  //     font-size: 20px;
+  //     font-weight: 700;
+  //     margin: 0;
+  //   }
+  // }
+
+  /* Section Styling */
+  // .branch .icon_info .card-icons {
+  //   background: $background-light;
+  //   color: $secondary-color;
+  // }
+
+  // .team .icon_info .card-icons {
+  //   background: #e0f8e9;
+  //   color: $hover-color;
+  // }
+
+  // .user .icon_info .card-icons {
+  //   background: #ffecdf;
+  //   color: #ff771d;
+  // }
+
+  // .info_count {
+  //   padding: 30px;
+  //   h6 {
+  //     font-size: 28px;
+  //     color: #012970;
+  //     font-weight: 700;
+  //     margin: 0;
+  //     padding: 0;
+  //     font-family: Roboto, sans-serif;
+  //   }
+  // }
+
+  /* News Section */
+  .news {
+    .post-item {
+      display: flex;
+      gap: 15px;
+      padding: 15px 0;
+
+      img {
+        width: 80px;
+        border-radius: 5px;
+      }
+
+      h4 {
+        font-size: 15px;
+        font-weight: bold;
+        margin: 0;
+
+        a {
+          color: $text-dark;
+          transition: color 0.3s;
+
+          &:hover {
+            color: $primary-color;
+          }
+        }
+      }
+
+      p {
+        font-size: 14px;
+        color: $text-muted;
+        margin: 0;
+      }
+    }
+  }
+
+  /* Table Sections */
+  .recent-sales,
+  .top-selling {
+    .table thead {
+      background: $background-light;
+
+      th {
+        border: none;
+      }
+    }
+
+    img {
+      border-radius: 5px;
+      max-width: 60px;
+    }
+  }
+}
